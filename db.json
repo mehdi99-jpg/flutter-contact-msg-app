@@ -1,0 +1,76 @@
+{
+  "contacts": [
+    {
+      "id": 1,
+      "name": "Mohamed",
+      "profile": "https://avatars.githubusercontent.com/u/7803765?s=100",
+      "type": "Professor",
+      "score": 670
+    },
+    {
+      "id": 2,
+      "name": "Youssef",
+      "profile": "https://avatars.githubusercontent.com/u/43423207?s=100",
+      "type": "Developer",
+      "score": 750
+    },
+    {
+      "id": 3,
+      "name": "Hyndi",
+      "profile": "https://avatars.githubusercontent.com/u/5832566?s=100",
+      "type": "Student",
+      "score": 950
+    },
+    {
+      "id": 4,
+      "name": "Anas",
+      "profile": "https://avatars.githubusercontent.com/u/1234567?s=100",
+      "type": "Student",
+      "score": 820
+    },
+    {
+      "id": 5,
+      "name": "Sarah",
+      "profile": "https://avatars.githubusercontent.com/u/2345678?s=100",
+      "type": "Professor",
+      "score": 590
+    },
+    {
+      "id": 6,
+      "name": "Amine",
+      "profile": "https://avatars.githubusercontent.com/u/3456789?s=100",
+      "type": "Developer",
+      "score": 880
+    }
+  ],
+  "messages": [
+    {
+      "id": 36,
+      "contactID": 2,
+      "message": "Slt",
+      "type": "sent",
+      "date": "2021-02-23 12:52:13.127223"
+    },
+    {
+      "id": 37,
+      "contactID": 2,
+      "message": "OK",
+      "type": "received",
+      "date": "2021-02-23 12:52:13.155122"
+    },
+    {
+      "id": 38,
+      "contactID": 1,
+      "message": "Bonjour Professeur",
+      "type": "sent",
+      "date": "2026-07-07 10:15:00.000000"
+    },
+    {
+      "id": 39,
+      "contactID": 1,
+      "message": "Bonjour, comment allez-vous ?",
+      "type": "received",
+      "date": "2026-07-07 10:16:00.000000"
+    }
+  ]
+}
